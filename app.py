@@ -35,7 +35,7 @@ def agregar_moto():
 	guardar_motos(motos)
 
 	return jsonify({
-		"message": "vehiculo recibido correctamente",
+		"message": "vehiculo recibido exitosamente",
 		"moto": nueva_moto
 	}),201
 
