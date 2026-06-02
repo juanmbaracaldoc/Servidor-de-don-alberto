@@ -23,8 +23,6 @@ def guardar_motos(motos):
 @app.route('/api/peritajes', methods=['GET'])
 def obtener_motos():
 
-    x = 1/0
-
     motos = cargar_motos()
     return jsonify(motos)
 
